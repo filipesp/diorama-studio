@@ -1,0 +1,17 @@
+Diorama Studio V8.2
+Instale o ZIP em Preferences > Add-ons > Install from Disk. Desative a versao anterior e reinicie o Blender.
+Novo na 7.1: a montanha da cachoeira anda junto com o terreno (entra pelo fundo, sai pela frente, a agua afina ate sumir na parede); brilho funcionando no Blender 5.x; botao 'Checar colisao'; WAVs antigos sao apagados.
+
+Novo na 7.2: sem cachoeiras escorrendo pelas paredes; uma margem de terra fecha o bloco e a agua nao vaza pela lateral.
+
+Novo na 7.3: cachoeira refeita - pico rochoso menor e estreito, queda em arco com listras animadas e espuma no poco.
+Novo na 7.4: botao Renderizar video (seguro) - renderiza quadro a quadro, refaz quadros pretos e monta o MP4 com som.
+Novo na 7.5: o render seguro roda num Blender separado em segundo plano, com prioridade baixa (o computador fica livre); se cancelar, continua de onde parou.
+Novo na 7.6: o render seguro tambem acha e refaz quadros corrompidos pela placa de video (chuvisco, amarelo, laranja), comparando cada quadro com os vizinhos.
+Novo na 7.7: qualidade Alta rapida - 1080 px com contorno feito no compositor (~2 s por quadro, video de 16 s em ~17 min, contra ~2 h na Alta).
+Novo na 7.8: opcao Pixel art - imagem em blocos (320x180 'pixels' de arte em 1080p) com paleta reduzida, estilo jogo 16-bit. Usa o contorno rapido, entao renderiza na velocidade da Alta rapida em qualquer qualidade (menos Preview). Para mudar o tamanho do pixel ou o numero de cores: PIXEL_TAM e PIXEL_CORES no engine.py.
+Novo na 7.9: Pixel art estilo fliperama (vem ligado) - a imagem e feita de verdade em 270x270 pixels e ampliada sem borrar, cores mais vivas, sombras roxas em vez de preto e sem a hachura. O efeito aparece so no render (F12 / video), nao na janela 3D. Ajustes no engine.py: PIXEL_TAM, PIXEL_CORES, PIXEL_SATURACAO; PIXEL_CONTORNO = True liga um contorno escuro de 1 pixel (vem desligado).
+Correcao 7.9 (render seguro): se a pasta _quadros tiver quadros de outra cena (outra versao, outra qualidade, pixel ligado/desligado), eles vao para uma subpasta antigos_<data> em vez de entrar no video novo; quadros de tamanho errado sao refeitos; a conferencia nunca mais derruba o render.
+Novo na 8.0: lista Estilo no painel - Low poly (o original), Pixel art ou Neon. Neon: cena escura com as bordas de tudo acesas em rosa e ciano, com brilho; renderiza rapido (~3 s por quadro em 1080). Como o Pixel art, o efeito aparece so no render (F12 / video). Ajustes no engine.py: NEON_ROSA, NEON_CIANO, NEON_FUNDO, NEON_LIMIAR, NEON_INTENSIDADE.
+Novo na 8.1: o video sai com o nome do projeto e do estilo (ex.: neon.blend em Neon -> neon_0001-0480.mp4; ultima.blend em Pixel art -> ultima_pixel_0001-0480.mp4), entao um render nao apaga o de outro projeto. Vale para o render direto e o seguro (cada projeto tem sua pasta _quadros). Se voce escrever um caminho seu em Output Properties, ele e respeitado. O painel mostra o nome do video.
+Novo na 8.2: interface do add-on em ingles (painel, botoes, mensagens e avisos).
